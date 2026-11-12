@@ -203,6 +203,7 @@ export function apply(ctx: Context, config: Config): void {
   ctx.tools.register(
     defineTool({
       name: 'prompt_defense_status',
+      deferLoading: true,
       description:
         '查看提示词注入防御体系状态：当前会话污点、外部内容计数、注入命中计数、高危动作观测计数与审计轨迹路径。',
       parameters: {},
