@@ -13,7 +13,7 @@
 # dsh-prompt-defense
 
 ![version](https://img.shields.io/badge/version-0.1.0-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-orange)
 ![lang](https://img.shields.io/badge/lang-TypeScript-3178c6)
 ![tests](https://img.shields.io/badge/tests-16%20passing-brightgreen)
 
@@ -245,7 +245,7 @@ npm test        # = node tests/detect.test.mjs
 
 ## License
 
-MIT © jonah791
+PolyForm Noncommercial License 1.0.0 © jonah791
 
 ---
 
